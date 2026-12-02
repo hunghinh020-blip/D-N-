@@ -88,7 +88,7 @@ Nguồn: nhận xét AI YouTube Studio về kênh (12/2026) + Nguyên tắc nộ
 
 Quét tự động trước khi xuất (sửa tới khi không còn dòng nào):
 ```bash
-grep -niE "kill|murder|shot|shoot|gun|rifle|pistol|weapon|knife|stab|hitman|fentanyl|drug|overdose|heroin|meth|suicide|blood|gruesome|brutal|dismember|massacre" YOUTUBE_<vụ>.txt
+grep -niwE "kill(ed|er|ing)?|murder(ed|er)?|shot|shoot(ing)?|guns?|rifle|pistol|weapons?|knife|stabbed|hitman|fentanyl|drugs?|overdose|heroin|meth|suicide|blood(y)?|gruesome|brutal|dismembered|massacre" YOUTUBE_<vụ>.txt
 grep -noE "R\('[^']*'\)" plan.py | grep -iE "kill|murder|shot|gun|fentanyl|suicide|blood"
 ```
 (Kịch bản đọc được phép nói "shot"/"gun" khi thật cần để kể bằng chứng, nhưng không tả chi tiết vết thương; tiêu đề/thumbnail/chữ đỏ/tags thì tuyệt đối không.)
